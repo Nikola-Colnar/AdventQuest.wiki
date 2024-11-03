@@ -1,6 +1,6 @@
 
 
-# Programsko inženjerstvo ak.god 2024./2025
+# Programsko inženjerstvo ak.god 2024./2029
 ## Sveučilište u Zagrebu
 ## Fakultet elektrotehnike i računarstva
 # AdventQuest
