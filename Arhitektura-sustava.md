@@ -1,4 +1,22 @@
-# Opis Sustava
+# Opis Arhitekture
+
+* Za naš sustav odabrali smo arhitektonski stil klijent-poslužitelj. To omogućuje relativno jednostavnu izvedbu i čuvanje svih korisničkih podataka na jednom mjestu. 
+* Sustav se sastoji od tri podsustava: 
+  * frontenda - izveden kao single page aplikacija(SPA) koji pruža korisničko sučelje u internetskom pregledniku i putem HTTP zahtjeva komunicira s 
+                backendom.
+  * backenda - prima korisničke zahtjeve, obrađuje ih i šalje odgovore u obliku podataka spremljenih u JSON formatu. Pritom može pristupati bazi podataka    
+               i upisivati, brisati, čitati ili mijenjati podatke.
+  * relacijske baze podataka - Služi kao spremište svih podataka važnih za rad sustava. Implementira integritetska ograničenja koja osiguravaju 
+                               smislenost spremljenog stanja sustava.
+  Aplikacija će biti postavljena na cloud platformu Render. Render je odabran jer omogućuje besplatno posluživanje malih aplikacija ovog tipa. Render ne 
+  podržava nativno aplikacije u Java Spring frameworku pa će frontend i backend biti pokretani pomoću dva docker kontenjera.
+* Spremišta podataka: podaci se spremaju u H2 relacijsku bazu podataka. H2 je in-memory baza što omogućuje lakše testiranje tijekom razvoja(ponovnim 
+  pokretanjem aplikacije baza se prazni jer nije spremljena u trajnoj memoriji). Produkcijska verzija aplikacije koristiti će perzistentu bazu podataka,  
+  čime će korisnički podaci biti sačuvani u slučaju pada sustava ili resetiranja.
+* Mrežni protokoli: 
+
+
+
 
 Sustav se sastoji od tri dijela: 
 * frontenda izveden kao single page aplikacija(SPA) 
