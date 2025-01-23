@@ -29,8 +29,7 @@ Intellij - Intellij je također integrirano razvojno okruženje u kojem smo razv
 ## Alati za ispitivanje
 
 Selenium IDE (verzija 3.17.2) - Selenium IDE je alat za automatsko testiranje web aplikacija koji omogućuje snimanje, reproduciranje i generiranje testova putem vizualnog sučelja.
-
-## Alati za razmještaj - 
+ 
 
 
 
