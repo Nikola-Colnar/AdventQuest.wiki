@@ -2,6 +2,29 @@
 | ---- |:--------------------- |:------- |:---------- |
 |  0.1 | Napravljen predložak  |Roko Vrdoljak| 4.11.2024 |
 |  0.2 | Napravljena Home stranica | Roko Vrdoljak        | 4.11.2024           |
-|  0-3 | Napravljen opis projektnog zadatka                      | Roko Vrdoljak        | 4.11.2024            |
+|  0.3 | Dodan opis projektnog zadatka                      | Roko Vrdoljak        | 4.11.2024            |
+|  0.4 | Dodani usporedba naše aplikacije s postojećim rješenjima| Roko Vrdoljak | 4.11.2024|
+|  0.5 | Dodani neki funkcionalni zahtjevi  |Roko Vrdoljak| 11.11.2024 |
+|  0.6 | Dodani neki dodatni funckionalni zahtjevi, dionici i aktori i njihovi funkcionalni zahtjevi  |Roko Vrdoljak| 12.11.2024 |
+|  0.7 | Dodani obrasci uporabe  |Roko Vrdoljak| 13.11.2024 |
+|  0.8 | Dodani dijagrami obrazaca uporabe  |Roko Vrdoljak| 13.11.2024 |
+|  0.9 | Dodani obrasci uporabe  |Roko Vrdoljak| 14.11.2024 |
+|  1.0 | Dodan opis arhitekture  |Roko Vrdoljak| 15.11.2024 |
+|  1.1 | Opisana organizacija aplikacije  |Roko Vrdoljak| 15.11.2024 |
+|  1.2 | Opisana baza podataka  |Roko Vrdoljak| 15.11.2024 |
+|  1.3 | Dodan opis tablica baze podataka  |Roko Vrdoljak| 15.11.2024 |
+|  1.4 | Dodani dijagrami baze podataka |Roko Vrdoljak| 16.11.2024 |
+|  1.5 | Dodane moguće nadogradnje projektnog zadatka|Roko Vrdoljak| 12.1.2025 |
+|  1.6 | Dodani nefunkcionalni zahtjevi| 13.1.2025 |
+|  1.7 | Dodani i opisan UML dijagram stanja| 22.1.2025 |
+|  1.8 | Dodani i opisan UML dijagram aktivnosti| 22.1.2025 |
+|  1.9 | Dodani i opisan UML dijagram stanja| 22.1.2025 |
+|  2.0 | Dodan dijagram komponenata| 22.1.2025 |
+|  2.1 | Dodan dijagram razmještaja| 22.1.2025 |
+|  2.2 | Opisane tehnologije za implementaciju aplikacije| 22.1.2025 |
+|  2.3 | Napisan zaključak i budući rad| 23.1.2025 |
+
+
+
 
 
