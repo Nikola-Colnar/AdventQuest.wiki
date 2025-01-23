@@ -10,7 +10,7 @@ JavaScript (ECMAScript 2024 (ES15)) - JavaScript je skriptni jezik koji se koris
 
 React JS (verzija 18) - React.js je JavaScript biblioteka za izradu brzih i interaktivnih korisničkih sučelja single page web aplikacija, koja omogućuje učinkovito ažuriranje i renderiranje komponenti zahvaljujući virtualnom DOM-u i deklarativnom pristupu. U Reactu smo razvijali frontend aplikacije.
 
-Node JS (verzija 22) - Node.js je runtime okruženje za JavaScript koje omogućuje pokretanje server-side aplikacija izvan web preglednika, pružajući visoku skalabilnost i asinkrono upravljanje zahtjevima, što ga čini idealnim za izradu brzih i učinkovitih web aplikacija.
+Node JS (verzija 22) - Node.js je runtime okruženje za JavaScript koje omogućuje pokretanje JavaScript koda izvan web preglednika, pružajući visoku skalabilnost i asinkrono upravljanje zahtjevima, što ga čini idealnim za izradu brzih i učinkovitih web aplikacija.
 
 Spring Boot (verzija 3.3.5) - Spring Boot je Java framework koji pojednostavljuje razvoj backend aplikacija omogućujući brzu konfiguraciju i automatsko upravljanje komponentama, što ga čini idealnim za izradu robusnih i skalabilnih web aplikacija. U Spring Bootu smo razvijali backend.
 
