@@ -24,8 +24,10 @@
 |  2.2 | Dodan dijagram komponenata|Roko Vrdoljak| 22.1.2025 |
 |  2.3 | Dodan dijagram razmještaja|Roko Vrdoljak| 22.1.2025 |
 |  2.4 | Dodan dijagram razreda|Roko Vrdoljak| 22.1.2025 |
-|  2.4 | Opisane tehnologije za implementaciju aplikacije|Roko Vrdoljak| 22.1.2025 |
-|  2.5 | Napisan zaključak i budući rad|Roko Vrdoljak| 23.1.2025 |
+|  2.5 | Opisane tehnologije za implementaciju aplikacije|Roko Vrdoljak| 22.1.2025 |
+|  2.6 | Napisan zaključak i budući rad|Roko Vrdoljak| 23.1.2025 |
+|  2.7 | Ažuriran popis literature|Roko Vrdoljak| 23.1.2025 |
+
 
 
 
