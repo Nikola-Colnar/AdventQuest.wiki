@@ -8,6 +8,31 @@ JavaScript (ECMAScript 2024 (ES15)) - JavaScript je skriptni jezik koji se koris
 
 ## Radni okviri i biblioteke
 
+React JS (verzija 18) - React.js je JavaScript biblioteka za izradu brzih i interaktivnih korisničkih sučelja web aplikacija, koja omogućuje učinkovito ažuriranje i renderiranje komponenti zahvaljujući virtualnom DOM-u i deklarativnom pristupu. U Reactu smo razvijali frontend aplikacije.
+
+Node JS (verzija 22) - Node.js je runtime okruženje za JavaScript koje omogućuje pokretanje server-side aplikacija izvan web preglednika, pružajući visoku skalabilnost i asinkrono upravljanje zahtjevima, što ga čini idealnim za izradu brzih i učinkovitih web aplikacija.
+
+Spring Boot (verzija 3.3.5) - Spring Boot je Java framework koji pojednostavljuje razvoj backend aplikacija omogućujući brzu konfiguraciju i automatsko upravljanje komponentama, što ga čini idealnim za izradu robusnih i skalabilnih web aplikacija. U Spring Bootu smo razvijali backend.
+
+## Baza podataka
+
+## Razvojni alati
+
+Git (verzija 2.28.0) - Git je distribuirani sustav za praćenje verzija koji omogućuje praćenje promjena u datotekama i suradnju na projektima, čineći upravljanje kodom učinkovitijim i organiziranim. Naša aplikacija koristi Git za praćenje verzija projekta.
+
+GitHub - GitHub je platforma za hosting i upravljanje Git repozitorijima koja omogućuje suradnju, praćenje promjena i dijeljenje koda među programerima. Naša aplikacija se nalazi na Githubu.
+
+Visual Studio Code (verzija 1.96.4) - Visual Studio Code je integrirano razvojno okruženje u kojem smo razvijali aplikaciju.
+
+Intellij - Intellij je također integrirano razvojno okruženje u kojem smo razvijali aplikaciju.
+
+## Alati za ispitivanje
+
+Selenium IDE (verzija 3.17.2) - Selenium IDE je alat za automatsko testiranje web aplikacija koji omogućuje snimanje, reproduciranje i generiranje testova putem vizualnog sučelja.
+
+## Alati za razmještaj - 
+
+
 
 
 
