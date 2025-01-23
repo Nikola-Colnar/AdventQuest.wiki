@@ -28,6 +28,8 @@
 |  2.6 | Napisan zaključak i budući rad|Roko Vrdoljak| 23.1.2025 |
 |  2.7 | Ažuriran popis literature|Roko Vrdoljak| 23.1.2025 |
 |  2.8 | Dodane upute za puštanje u pogon|Roko Vrdoljak| 23.1.2025 |
+|  2.9 | Ispitivanje programskog rješenja|Antonio Poleto| 24.1.2025 |
+
 
 
 
