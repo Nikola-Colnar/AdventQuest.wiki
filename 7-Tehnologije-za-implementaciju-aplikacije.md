@@ -8,7 +8,7 @@ JavaScript (ECMAScript 2024 (ES15)) - JavaScript je skriptni jezik koji se koris
 
 ## Radni okviri i biblioteke
 
-React JS (verzija 18) - React.js je JavaScript biblioteka za izradu brzih i interaktivnih korisničkih sučelja web aplikacija, koja omogućuje učinkovito ažuriranje i renderiranje komponenti zahvaljujući virtualnom DOM-u i deklarativnom pristupu. U Reactu smo razvijali frontend aplikacije.
+React JS (verzija 18) - React.js je JavaScript biblioteka za izradu brzih i interaktivnih korisničkih sučelja single page web aplikacija, koja omogućuje učinkovito ažuriranje i renderiranje komponenti zahvaljujući virtualnom DOM-u i deklarativnom pristupu. U Reactu smo razvijali frontend aplikacije.
 
 Node JS (verzija 22) - Node.js je runtime okruženje za JavaScript koje omogućuje pokretanje server-side aplikacija izvan web preglednika, pružajući visoku skalabilnost i asinkrono upravljanje zahtjevima, što ga čini idealnim za izradu brzih i učinkovitih web aplikacija.
 
