@@ -16,6 +16,8 @@ Spring Boot (verzija 3.3.5) - Spring Boot je Java framework koji pojednostavljuj
 
 ## Baza podataka
 
+H2 (verzija 2.2.224) - H2 je lagana i brza relacijska baza podataka koja se jednostavno postavlja i često koristi za razvoj, testiranje ili manje aplikacije.
+
 ## Razvojni alati
 
 Git (verzija 2.28.0) - Git je distribuirani sustav za praćenje verzija koji omogućuje praćenje promjena u datotekama i suradnju na projektima, čineći upravljanje kodom učinkovitijim i organiziranim. Naša aplikacija koristi Git za praćenje verzija projekta.
