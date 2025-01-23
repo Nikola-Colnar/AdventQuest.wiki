@@ -2,9 +2,9 @@
 
 ## Programski jezici
 **Java** (Verzija **21**) - 
-Java je objektno-orijentirani programski jezik visokog nivoa, dizajniran za pokretanje na različitim platformama bez potrebe za prilagodbom koda. Poznata je po prenosivosti zahvaljujući Java Virtual Machine (JVM), te se koristi za razvoj velikih, skalabilnih i sigurnih aplikacija. S Javom smo razvijali backend u Spring Bootu.
+Java je objektno-orijentirani programski jezik visoke razine, dizajniran za pokretanje na različitim platformama bez potrebe za prilagodbom koda. Poznata je po prenosivosti zahvaljujući korištenju virtualnog stroja Java Virtual Machine (JVM) za izvođene, te se koristi za razvoj velikih, skalabilnih i sigurnih aplikacija. U Javi smo razvijali backend u Spring Bootu.
 
-**JavaScript** (ECMAScript 2024 (**ES15**)) - JavaScript je skriptni jezik koji se koristi za izradu dinamičkih i interaktivnih web aplikacija, omogućujući manipulaciju sadržajem stranice, rukovanje korisničkim interakcijama i komunikaciju s poslužiteljem, te se najčešće koristi zajedno s HTML-om i CSS-om za izgradnju modernih web sučelja. S JavaScriptom smo razvijali frontend pomoću React JS biblioteke.
+**JavaScript** (ECMAScript 2024 (**ES15**)) - JavaScript je skriptni jezik koji se koristi za izradu dinamičkih i interaktivnih web aplikacija, omogućujući manipulaciju sadržajem stranice, rukovanje korisničkim interakcijama i komunikaciju s poslužiteljem, te se najčešće koristi zajedno s HTML-om i CSS-om za izgradnju modernih web sučelja. U JavaScriptu smo razvijali frontend pomoću React JS biblioteke.
 
 ## Radni okviri i biblioteke
 
@@ -23,10 +23,10 @@ Java je objektno-orijentirani programski jezik visokog nivoa, dizajniran za pokr
 **Git **(verzija **2.28.0**) - Git je distribuirani sustav za praćenje verzija koji omogućuje praćenje promjena u datotekama i suradnju na projektima, čineći upravljanje kodom učinkovitijim i organiziranim. Naša aplikacija koristi Git za praćenje verzija projekta.
 
 **GitHub**- GitHub je platforma za hosting i upravljanje Git repozitorijima koja omogućuje suradnju, praćenje promjena i dijeljenje koda među programerima. Naša aplikacija se nalazi na Githubu.
+**integrirana razvojna okruženja koja smo koristili pri razvoju aplikacije:
+  **Visual Studio Code** (verzija **1.96.4**)
 
-**Visual Studio Code** (verzija **1.96.4**) - Visual Studio Code je integrirano razvojno okruženje u kojem smo razvijali aplikaciju.
-
-**Intellij** (verzija **2024.3.2**) - Intellij je također integrirano razvojno okruženje u kojem smo razvijali aplikaciju.
+  **Intellij** (verzija **2024.3.2**)
 
 ## Alati za ispitivanje
 
