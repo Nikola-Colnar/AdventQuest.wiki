@@ -1,1 +1,1 @@
-de
+# Korištene tehnologije i alati
