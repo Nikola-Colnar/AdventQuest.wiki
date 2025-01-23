@@ -26,7 +26,7 @@ GitHub - GitHub je platforma za hosting i upravljanje Git repozitorijima koja om
 
 Visual Studio Code (verzija 1.96.4) - Visual Studio Code je integrirano razvojno okruženje u kojem smo razvijali aplikaciju.
 
-Intellij - Intellij je također integrirano razvojno okruženje u kojem smo razvijali aplikaciju.
+Intellij (verzija 2024.3.2) - Intellij je također integrirano razvojno okruženje u kojem smo razvijali aplikaciju.
 
 ## Alati za ispitivanje
 
