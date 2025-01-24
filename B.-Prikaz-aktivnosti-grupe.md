@@ -161,20 +161,21 @@
 | Zaključak i budući rad | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Popis literature | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Izrada prezentacije | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-|  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-|  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-|  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-|  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-|  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-|  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-|  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-|  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-|  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-|  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-|  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-|  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-|  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-|  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Autentikacija za backend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| prijava i registracija - frontend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| prijava i registracija - backend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| izrada kalendara | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| dodavanje događaja - frontend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| dodavanje događaja - backend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| likeovi i komentari | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| uređivanje izgleda stranice | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| upravljanje granama na GitHubu | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Implementacija Socket.io poslužitelja | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Autentikacija Socket.io vezu | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Izrada React komponenti za chat | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Uključivanje AI agenta u chat | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| testiranje komponenti | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| testiranje sustava | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 
 # Dijagram pregleda promjena
 
