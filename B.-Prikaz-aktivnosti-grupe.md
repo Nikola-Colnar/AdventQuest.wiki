@@ -18,7 +18,7 @@
 * Prisustvovali: Nikola Colnar, Roko Vrdoljak, Marko Grgurić, Karlo Matanić, Tomislav Pap, Antonio Poleto, Lovro Vuletić.
 * Teme sastanka:
   * Općeniti plan i tijek izrade aplikacije
-  * Dogovor oko prisustva tehničkkim predavanjima
+  * Dogovor oko prisustva tehničkim predavanjima
 
 4. sastanak 
 * Datum: 28.10.2024
