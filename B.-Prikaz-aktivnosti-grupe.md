@@ -138,6 +138,37 @@
 | 22.10.2024-12.11.2024  | Firebase i OAuth 2.0|Antonio Poleto|
 
 
+# Tablica aktivnosti
+| Aktivnost | Roko Vrdoljak | Nikola Colnar | Antonio Poleto | Tomislav Pap | Lovro Vuletić | Marko Grgurić | Karlo Matanić | 
+|-----------|---------------|---------------|----------------|--------------|---------------|---------------|---------------|
+| Upravljanje projektom | 0 | 0 | 0 | 0 | 0 | 0 |0 | 
+| Opis projektnog zadatka | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Funkcionalni zahtjevi | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Opis pojedinih obrazaca | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Dijagram obrazaca | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Sekvencijski dijagrami | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Opis ostalih zahtjeva | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+
+
+
+
 
                                         
 
