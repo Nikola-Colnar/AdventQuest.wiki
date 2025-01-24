@@ -154,7 +154,7 @@
 | Dijagram komponenti | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Korištene tehnologije i alati| 1 | 0 | 0 | 0 | 0 | 0 |0 |
 | Ispitivanje programskog rješenja - komponente | 1 | 0 | 0 | 0 | 0 | 0 |0 |
-| Ispitivanje programskog rješenja - sustav | 0 | 2 | 0 | 0 | 0 | 0 |0 |
+| Ispitivanje programskog rješenja - sustav | 2 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram razmještaja | 2 | 0 | 0 | 0 | 0 | 0 |0 |
 | Upute za puštanje u pogon | 2 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dnevnik sastajanja | 0.5 | 0 | 0 | 0 | 0 | 0 |0 |
