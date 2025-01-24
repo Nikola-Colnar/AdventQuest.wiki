@@ -160,7 +160,7 @@
 | Dnevnik sastajanja | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Zaključak i budući rad | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Popis literature | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-|  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Izrada prezentacije | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 |  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 |  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 |  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
