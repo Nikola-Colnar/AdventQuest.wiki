@@ -167,7 +167,11 @@
 | Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 
 
+# Ključni izazovi i rješenja
 
+Ovdje su navedeni neki od problema s kojima smo se susreli tijekom rada koji su uzrokovali najveće odstupanje od planova, kašnjenje ili dodatno neplanirano radno opterećenje.
+* Problemi s deploymentom za prvu predaju zbog autentikacije pomoću Firebasea - Nažalost nismo mogli slijediti upute za postavljanje aplikacije na Render zbog prisutnosti tajnih datoteka koje nismo mogli postaviti na besplatnu verziju Rendera. Naknadni prijelaz na metodu autentikacije po uzoru na repozitorij predmeta je usporio razvoj backenda.
+* Provjera JWT tokena za autetntikaciju pri spajanju na Socket.io server - Bilo je potrebno na serveru koji se pokreće na drugom portu provjeriti valjanost JWT tokena koji je korisnik dobio od backenda prilikom prijave ili registracije. Backend nasumično je ili nije dobivao token u zaglavlju s kolačićima zahtjeva za otvaranje veze. Na kraju se pokazalo da je problem bio u statičkoj metodi `HttpCookie.parse()` korištenoj za parsiranje zaglavlja. Metoda nije radila za neke znakove koji bi se povremeno pojavili u tokenu, a kako je token pseudonasumičan niz znakova, nekm bi korisnicima tokeni bili u rezultatu parsiranja, a neki ne. 
 
 
                                         
