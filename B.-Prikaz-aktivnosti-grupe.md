@@ -147,7 +147,7 @@
 | Dijagram obrazaca | 4 | 0 | 0 | 0 | 0 | 0 |0 |
 | Sekvencijski dijagrami | 4 | 0 | 0 | 0 | 0 | 0 |0 |
 | Opis ostalih zahtjeva | 2 | 0 | 0 | 0 | 0 | 0 |0 |
-| Baza podataka | 2 | 0 | 0 | 0 | 0 | 0 |0 |
+| Baza podataka | 2 | 0 | 0 | 0 | 15 | 0 |0 |
 | Dijagram razreda | 1 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram stanja | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram aktivnosti | 3 | 0 | 0 | 0 | 0 | 0 |0 |
@@ -166,15 +166,16 @@
 | prijava i registracija - backend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | izrada kalendara | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | dodavanje događaja - frontend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| dodavanje događaja - backend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| likeovi i komentari | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| dodavanje događaja - backend | 0 | 0 | 0 | 0 | 5 | 0 |0 |
+| likeovi i komentari | 0 | 0 | 0 | 0 | 5 | 0 |0 |
 | uređivanje izgleda stranice | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | upravljanje granama na GitHubu | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Implementacija Socket.io poslužitelja | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Autentikacija Socket.io vezu | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Autentifikacija Socket.io vezu | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Izrada React komponenti za chat | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Uključivanje AI agenta u chat | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-
+| Ostvarivanje funkcionalnosti backend | 0 | 0 | 0 | 0 | 10 | 0 |0 |
+| Ostvarivanje funkcionalnosti frontend| 0 | 0 | 0 | 0 | 0 | 0 |0 |
 # Dijagram pregleda promjena
 
 # Ključni izazovi i rješenja
