@@ -140,7 +140,7 @@
 # Tablica aktivnosti
 | Aktivnost | Roko Vrdoljak | Nikola Colnar | Antonio Poleto | Tomislav Pap | Lovro Vuletić | Marko Grgurić | Karlo Matanić | 
 |-----------|---------------|---------------|----------------|--------------|---------------|---------------|---------------|
-| Upravljanje projektom | 0 | 0 | 0 | 10 | 0 | 20 |15 | 
+| Upravljanje projektom | 0 | 0 | 0 | 10 | 10 | 20 |15 | 
 | Opis projektnog zadatka | 4 | 0 | 0 | 0 | 0 | 0 |0 |
 | Funkcionalni zahtjevi | 3 | 0 | 0 | 5 | 5 | 5 |5 |
 | Opis pojedinih obrazaca | 3 | 0 | 0 | 0 | 0 | 0 |0 |
