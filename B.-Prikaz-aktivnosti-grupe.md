@@ -151,20 +151,20 @@
 | Baza podataka | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram razreda | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram stanja | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Dijagram aktivnosti | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Dijagram komponenti | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Korištene tehnologije i alati| 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Ispitivanje programskog rješenja | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Dijagram razmještaja | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Upute za puštanje u pogon | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Dnevnik sastajanja | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Zaključak i budući rad | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Popis literature | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+|  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+|  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+|  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+|  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+|  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 
 
 # Ključni izazovi i rješenja
