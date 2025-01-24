@@ -140,7 +140,7 @@
 # Tablica aktivnosti
 | Aktivnost | Roko Vrdoljak | Nikola Colnar | Antonio Poleto | Tomislav Pap | Lovro Vuletić | Marko Grgurić | Karlo Matanić | 
 |-----------|---------------|---------------|----------------|--------------|---------------|---------------|---------------|
-| Upravljanje projektom | 0 | 0 | 0 | 10 | 0 | 20 |0 | 
+| Upravljanje projektom | 0 | 0 | 0 | 10 | 0 | 20 |15 | 
 | Opis projektnog zadatka | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Funkcionalni zahtjevi | 3 | 0 | 0 | 5 | 5 | 5 |0 |
 | Opis pojedinih obrazaca | 3 | 0 | 0 | 0 | 0 | 0 |0 |
@@ -162,20 +162,20 @@
 | Popis literature | 0.5 | 0 | 0 | 0 | 0 | 0 |0 |
 | Izrada prezentacije | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Autentikacija za backend | 0 | 0 | 10 | 40 | 0 | 0 |0 |
-| Prijava i registracija - frontend | 0 | 0 | 0 | 13 | 0 | 34 |0 |
+| Prijava i registracija - frontend | 0 | 0 | 0 | 13 | 0 | 34 |23 |
 | Prijava i registracija - backend | 0 | 0 | 0 | 28 | 10 | 21 |0 |
-| Izrada kalendara | 0 | 0 | 0 | 0 | 0 | 20 |0 |
-| Dodavanje događaja - frontend | 0 | 0 | 0 | 0 | 0 | 11 |0 |
-| Dodavanje događaja - backend | 0 | 0 | 0 | 0 | 5 | 2 |0 |
-| Likeovi i komentari | 0 | 0 | 0 | 0 | 5 | 5 |0 |
-| Uređivanje izgleda stranice | 0 | 0 | 4 | 0 | 0 | 23 |0 |
-| Upravljanje granama na GitHubu | 0 | 0 | 0 | 5 | 0 | 3 |0 |
+| Izrada kalendara | 0 | 0 | 0 | 0 | 0 | 20 |5 |
+| Dodavanje događaja - frontend | 0 | 0 | 0 | 0 | 0 | 11 |4 |
+| Dodavanje događaja - backend | 0 | 0 | 0 | 0 | 5 | 2 |1 |
+| Likeovi i komentari | 0 | 0 | 0 | 0 | 5 | 5 |1 |
+| Uređivanje izgleda stranice | 0 | 0 | 4 | 0 | 0 | 23 |19 |
+| Upravljanje granama na GitHubu | 0 | 0 | 0 | 5 | 0 | 3 |2 |
 | Implementacija Socket.io poslužitelja | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Autentifikacija Socket.io vezu | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Izrada React komponenti za chat | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Uključivanje AI agenta u chat | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Ostvarivanje funkcionalnosti - backend | 0 | 0 | 10 | 70 | 40 | 20 |0 |
-| Ostvarivanje funkcionalnosti - frontend| 0 | 0 | 5 | 20 | 0 | 90 |0 |
+| Ostvarivanje funkcionalnosti - frontend| 0 | 0 | 5 | 20 | 0 | 90 |75 |
 
 # Ključni izazovi i rješenja
 
