@@ -162,20 +162,20 @@
 | Popis literature | 0.5 | 0 | 0 | 0 | 0 | 0 |0 |
 | Izrada prezentacije | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Autentikacija za backend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| prijava i registracija - frontend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| prijava i registracija - backend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| izrada kalendara | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| dodavanje događaja - frontend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| dodavanje događaja - backend | 0 | 0 | 0 | 0 | 5 | 0 |0 |
-| likeovi i komentari | 0 | 0 | 0 | 0 | 5 | 0 |0 |
-| uređivanje izgleda stranice | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| upravljanje granama na GitHubu | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Prijava i registracija - frontend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Prijava i registracija - backend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Izrada kalendara | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Dodavanje događaja - frontend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Dodavanje događaja - backend | 0 | 0 | 0 | 0 | 5 | 0 |0 |
+| Likeovi i komentari | 0 | 0 | 0 | 0 | 5 | 0 |0 |
+| Uređivanje izgleda stranice | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Upravljanje granama na GitHubu | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Implementacija Socket.io poslužitelja | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Autentifikacija Socket.io vezu | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Izrada React komponenti za chat | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Uključivanje AI agenta u chat | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Ostvarivanje funkcionalnosti backend | 0 | 0 | 0 | 0 | 10 | 0 |0 |
-| Ostvarivanje funkcionalnosti frontend| 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Ostvarivanje funkcionalnosti - backend | 0 | 0 | 0 | 0 | 10 | 0 |0 |
+| Ostvarivanje funkcionalnosti - frontend| 0 | 0 | 0 | 0 | 0 | 0 |0 |
 # Dijagram pregleda promjena
 
 # Ključni izazovi i rješenja
