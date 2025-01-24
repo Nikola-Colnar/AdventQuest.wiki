@@ -147,7 +147,7 @@
 | Dijagram obrazaca | 4 | 0 | 0 | 0 | 0 | 0 |0 |
 | Sekvencijski dijagrami | 4 | 0 | 0 | 0 | 0 | 0 |0 |
 | Opis ostalih zahtjeva | 3 | 0 | 0 | 0 | 0 | 0 |0 |
-| Baza podataka | 3 | 0 | 0 | 0 | 20 | 7 |0 |
+| Baza podataka | 3 | 0 | 0 | 10 | 20 | 7 |0 |
 | Dijagram razreda | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram stanja | 4 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram aktivnosti | 4 | 0 | 0 | 0 | 0 | 0 |0 |
