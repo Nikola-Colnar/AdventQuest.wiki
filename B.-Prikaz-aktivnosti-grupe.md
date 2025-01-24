@@ -174,7 +174,7 @@
 | Autentifikacija Socket.io vezu | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Izrada React komponenti za chat | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Uključivanje AI agenta u chat | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Ostvarivanje funkcionalnosti - backend | 0 | 0 | 0 | 170 | 50 | 0 |0 |
+| Ostvarivanje funkcionalnosti - backend | 0 | 0 | 0 | 70 | 20 | 0 |0 |
 | Ostvarivanje funkcionalnosti - frontend| 0 | 0 | 0 | 20 | 0 | 0 |0 |
 # Dijagram pregleda promjena
 
