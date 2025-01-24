@@ -176,7 +176,6 @@
 | Uključivanje AI agenta u chat | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Ostvarivanje funkcionalnosti - backend | 0 | 0 | 0 | 70 | 20 | 0 |0 |
 | Ostvarivanje funkcionalnosti - frontend| 0 | 0 | 0 | 20 | 0 | 0 |0 |
-# Dijagram pregleda promjena
 
 # Ključni izazovi i rješenja
 
