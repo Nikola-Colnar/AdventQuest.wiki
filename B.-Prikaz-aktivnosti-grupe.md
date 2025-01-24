@@ -176,6 +176,7 @@
 |  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 |  | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 
+# Dijagram pregleda promjena
 
 # Ključni izazovi i rješenja
 
