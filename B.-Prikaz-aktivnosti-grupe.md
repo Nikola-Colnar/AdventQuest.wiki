@@ -154,7 +154,8 @@
 | Dijagram aktivnosti | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram komponenti | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Korištene tehnologije i alati| 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Ispitivanje programskog rješenja | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Ispitivanje programskog rješenja - komponente | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Ispitivanje programskog rješenja - sustav | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram razmještaja | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Upute za puštanje u pogon | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dnevnik sastajanja | 0 | 0 | 0 | 0 | 0 | 0 |0 |
@@ -174,16 +175,16 @@
 | Autentikacija Socket.io vezu | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Izrada React komponenti za chat | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Uključivanje AI agenta u chat | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| testiranje komponenti | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| testiranje sustava | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 
 # Dijagram pregleda promjena
 
 # Ključni izazovi i rješenja
 
-Ovdje su navedeni neki od problema s kojima smo se susreli tijekom rada koji su uzrokovali najveće odstupanje od planova, kašnjenje ili dodatno neplanirano radno opterećenje.
+Ovdje su navedeni neki od problema s kojima smo se susreli tijekom rada koji su uzrokovali najveće odstupanje od planova, kašnjenje ili dodatno neplanirano radno opterećenje:
 * Problemi s deploymentom za prvu predaju zbog autentikacije pomoću Firebasea - Nažalost nismo mogli slijediti upute za postavljanje aplikacije na Render zbog prisutnosti tajnih datoteka koje nismo mogli postaviti na besplatnu verziju Rendera. Naknadni prijelaz na metodu autentikacije po uzoru na repozitorij predmeta je usporio razvoj backenda.
-* Provjera JWT tokena za autetntikaciju pri spajanju na Socket.io server - Bilo je potrebno na serveru koji se pokreće na drugom portu provjeriti valjanost JWT tokena koji je korisnik dobio od backenda prilikom prijave ili registracije. Backend nasumično je ili nije dobivao token u zaglavlju s kolačićima zahtjeva za otvaranje veze. Na kraju se pokazalo da je problem bio u statičkoj metodi `HttpCookie.parse()` korištenoj za parsiranje zaglavlja. Metoda nije radila za neke znakove koji bi se povremeno pojavili u tokenu, a kako je token pseudonasumičan niz znakova, nekm bi korisnicima tokeni bili u rezultatu parsiranja, a neki ne. 
+* Nedostatna Javina dokumentacija za netty-socketio - Javadoc sadrži popis klasa i metoda s vrlo oskudnim opisima, a ostatak pronađene dokumentacije većinom pokriva samo specifične primjene. 
+* Otvaranje sjednice prema bazi podataka - pri pozivanju metoda servisa iz `SocketModule` klase koja implementira Socket.io server pojavio se problem pri dohvaćanju liste članova grupe. Saznali smo da je uzrok nepostojanje sjednice s bazom pri pozivu servisa. Spring inače odmah po primitku REST zahtjeva (u kontrolerima) otvara sjednicu. Kako Socket.io server reagira na poruke koje ne pristižu HTTP-om pa stoga ne prolaze kroz kontroler, sjednicu otvara tek metoda repozitorija. Lista članova je ostvarena kao "many to many" veza. Pri dohvaćanju grupe hibernate dohvaća samo podatke o samoj grupi, a za dohvaćanje liste članova samo stvara zapis u kontekstu sjednice koji omogućuje da po potrebi kasnije može dohvatiti i te podatke iz baze. Dohvatom grupe Sjednica završava i taj se zapis gubi. Kada SocketModule pokuša pročitati listu članova iz group objekta, sjednica je već zatvorena i javlja se greška. Rješenje je bilo dodati `@Transactional` anotaciju prije metode u `SocketModule` koja poziva `groupService`.
+* Provjera JWT tokena za autetntikaciju pri spajanju na Socket.io server - Bilo je potrebno na serveru koji se pokreće na drugom portu provjeriti valjanost JWT tokena koji je korisnik dobio od backenda prilikom prijave ili registracije. Backend nasumično je ili nije dobivao token u zaglavlju s kolačićima zahtjeva za otvaranje veze. Pokazalo se da je problem bio u statičkoj metodi `HttpCookie.parse()` korištenoj za parsiranje zaglavlja. Metoda nije radila za neke znakove koji bi se povremeno pojavili u tokenu, a kako je token pseudonasumičan niz znakova, nekm bi korisnicima tokeni bili u rezultatu parsiranja, a neki ne. 
 
 
                                         
