@@ -145,12 +145,12 @@
 | Funkcionalni zahtjevi | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Opis pojedinih obrazaca | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram obrazaca | 4 | 0 | 0 | 0 | 0 | 0 |0 |
-| Sekvencijski dijagrami | 3 | 0 | 0 | 0 | 0 | 0 |0 |
+| Sekvencijski dijagrami | 4 | 0 | 0 | 0 | 0 | 0 |0 |
 | Opis ostalih zahtjeva | 2 | 0 | 0 | 0 | 0 | 0 |0 |
 | Baza podataka | 2 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram razreda | 1 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram stanja | 3 | 0 | 0 | 0 | 0 | 0 |0 |
-| Dijagram aktivnosti | 2 | 0 | 0 | 0 | 0 | 0 |0 |
+| Dijagram aktivnosti | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram komponenti | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Korištene tehnologije i alati| 1 | 0 | 0 | 0 | 0 | 0 |0 |
 | Ispitivanje programskog rješenja - komponente | 1 | 0 | 0 | 0 | 0 | 0 |0 |
@@ -160,7 +160,7 @@
 | Dnevnik sastajanja | 0.5 | 0 | 0 | 0 | 0 | 0 |0 |
 | Zaključak i budući rad | 1 | 0 | 0 | 0 | 0 | 0 |0 |
 | Popis literature | 0.5 | 0 | 0 | 0 | 0 | 0 |0 |
-| Izrada prezentacije | 2 | 0 | 0 | 0 | 0 | 0 |0 |
+| Izrada prezentacije | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Autentikacija za backend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | prijava i registracija - frontend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | prijava i registracija - backend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
