@@ -148,9 +148,9 @@
 | Dijagram obrazaca | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Sekvencijski dijagrami | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Opis ostalih zahtjeva | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Baza podataka | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Dijagram razreda | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Dijagram stanja | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Arhitektura i dizajn | 0 | 0 | 0 | 0 | 0 | 0 |0 |
