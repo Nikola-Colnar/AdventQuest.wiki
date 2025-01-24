@@ -7,8 +7,8 @@
 |  0.5 | Dodani neki funkcionalni zahtjevi  |Roko Vrdoljak| 11.11.2024 |
 |  0.6 | Dodani neki dodatni funckionalni zahtjevi, dionici i aktori i njihovi funkcionalni zahtjevi  |Roko Vrdoljak| 12.11.2024 |
 |  0.7 | Dodani obrasci uporabe  |Roko Vrdoljak| 12.11.2024 |
-|  0.8 | Dodani dijagrami obrazaca uporabe  |Roko Vrdoljak| 12.11.2024 |
-|  0.9 | Dodani obrasci uporabe  |Roko Vrdoljak| 12.11.2024 |
+|  0.8 | Dodani dijagrami obrazaca uporabe  |Roko Vrdoljak, Nikola Colnar| 12.11.2024 |
+|  0.9 | Dodani sekvencijski dijagrami  |Roko Vrdoljak, Nikola Colnar| 12.11.2024 |
 |  1.0 | Dodan opis arhitekture  |Roko Vrdoljak| 12.11.2024 |
 |  1.1 | Opisana organizacija aplikacije  |Roko Vrdoljak| 13.11.2024 |
 |  1.2 | Opisana baza podataka  |Roko Vrdoljak| 13.11.2024 |
