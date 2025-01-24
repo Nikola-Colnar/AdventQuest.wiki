@@ -140,23 +140,23 @@
 # Tablica aktivnosti
 | Aktivnost | Roko Vrdoljak | Nikola Colnar | Antonio Poleto | Tomislav Pap | Lovro Vuletić | Marko Grgurić | Karlo Matanić | 
 |-----------|---------------|---------------|----------------|--------------|---------------|---------------|---------------|
-| Upravljanje projektom | 0 | 0 | 0 | 10 | 10 | 20 |15 | 
-| Opis projektnog zadatka | 4 | 0 | 0 | 0 | 0 | 0 |0 |
-| Funkcionalni zahtjevi | 3 | 0 | 0 | 5 | 5 | 5 |5 |
+| Upravljanje projektom | 0 | 10 | 0 | 10 | 10 | 20 |15 | 
+| Opis projektnog zadatka | 4 | 1 | 0 | 0 | 0 | 0 |0 |
+| Funkcionalni zahtjevi | 3 | 1 | 0 | 5 | 5 | 5 |5 |
 | Opis pojedinih obrazaca | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram obrazaca | 4 | 0 | 0 | 0 | 0 | 0 |0 |
-| Sekvencijski dijagrami | 4 | 0 | 0 | 0 | 0 | 0 |0 |
-| Opis ostalih zahtjeva | 3 | 0 | 0 | 0 | 0 | 0 |0 |
+| Sekvencijski dijagrami | 4 | 1 | 0 | 0 | 0 | 0 |0 |
+| Opis ostalih zahtjeva | 3 | 1 | 0 | 0 | 0 | 0 |0 |
 | Baza podataka | 3 | 0 | 0 | 10 | 20 | 7 |0 |
 | Dijagram razreda | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram stanja | 4 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram aktivnosti | 4 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram komponenti | 3 | 0 | 0 | 0 | 0 | 0 |0 |
-| Korištene tehnologije i alati| 2 | 0 | 0 | 0 | 0 | 0 |0 |
+| Korištene tehnologije i alati| 2 | 2 | 0 | 0 | 0 | 0 |0 |
 | Ispitivanje programskog rješenja - komponente | 2 | 0 | 10 | 2 | 0 | 0 |0 |
 | Ispitivanje programskog rješenja - sustav | 2 | 0 | 0 | 4 | 2 | 0 |0 |
 | Dijagram razmještaja | 3 | 0 | 0 | 0 | 0 | 0 |0 |
-| Upute za puštanje u pogon | 2 | 0 | 0 | 0 | 0 | 0 |0 |
+| Upute za puštanje u pogon | 2 | 2 | 0 | 0 | 0 | 0 |0 |
 | Dnevnik sastajanja | 1 | 0 | 0 | 0 | 0 | 0 |0 |
 | Zaključak i budući rad | 2 | 0 | 0 | 0 | 0 | 0 |0 |
 | Popis literature | 1 | 0 | 0 | 0 | 0 | 0 |0 |
@@ -170,10 +170,10 @@
 | Likeovi i komentari | 0 | 0 | 0 | 0 | 5 | 5 |1 |
 | Uređivanje izgleda stranice | 0 | 0 | 4 | 0 | 0 | 23 |19 |
 | Upravljanje granama na GitHubu | 0 | 0 | 0 | 5 | 0 | 3 |2 |
-| Implementacija Socket.io poslužitelja | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Autentifikacija Socket.io vezu | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Implementacija Socket.io poslužitelja | 0 | 10 | 0 | 0 | 0 | 0 |0 |
+| Autentifikacija Socket.io vezu | 0 | 7 | 0 | 0 | 0 | 0 |0 |
 | Izrada React komponenti za chat | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Uključivanje AI agenta u chat | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Uključivanje AI agenta u chat | 0 | 10 | 0 | 0 | 0 | 0 |0 |
 | Ostvarivanje funkcionalnosti - backend | 0 | 0 | 10 | 70 | 40 | 20 |0 |
 | Ostvarivanje funkcionalnosti - frontend| 0 | 0 | 5 | 20 | 0 | 90 |75 |
 
