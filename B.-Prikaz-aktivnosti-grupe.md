@@ -162,7 +162,7 @@
 | Upravljanje granama na GitHubu | 0 | 0 | 0 | 5 | 0 | 3 |2 |
 | Implementacija Socket.io poslužitelja | 0 | 10 | 0 | 0 | 0 | 0 |0 |
 | Autentifikacija Socket.io vezu | 0 | 7 | 0 | 0 | 0 | 0 |0 |
-| Izrada React komponenti za chat | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Izrada React komponenti za chat | 0 | 0 | 0 | 0 | 0 | 2 |0 |
 | Uključivanje AI agenta u chat | 0 | 10 | 0 | 0 | 0 | 0 |0 |
 | Ostvarivanje funkcionalnosti - backend | 0 | 0 | 10 | 70 | 40 | 20 |0 |
 | Ostvarivanje funkcionalnosti - frontend| 0 | 0 | 5 | 20 | 0 | 90 |75 |
