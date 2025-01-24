@@ -141,25 +141,25 @@
 | Aktivnost | Roko Vrdoljak | Nikola Colnar | Antonio Poleto | Tomislav Pap | Lovro Vuletić | Marko Grgurić | Karlo Matanić | 
 |-----------|---------------|---------------|----------------|--------------|---------------|---------------|---------------|
 | Upravljanje projektom | 0 | 0 | 0 | 10 | 0 | 20 |15 | 
-| Opis projektnog zadatka | 3 | 0 | 0 | 0 | 0 | 0 |0 |
+| Opis projektnog zadatka | 4 | 0 | 0 | 0 | 0 | 0 |0 |
 | Funkcionalni zahtjevi | 3 | 0 | 0 | 5 | 5 | 5 |5 |
 | Opis pojedinih obrazaca | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram obrazaca | 4 | 0 | 0 | 0 | 0 | 0 |0 |
 | Sekvencijski dijagrami | 4 | 0 | 0 | 0 | 0 | 0 |0 |
-| Opis ostalih zahtjeva | 2 | 0 | 0 | 0 | 0 | 0 |0 |
-| Baza podataka | 2 | 0 | 0 | 10 | 20 | 7 |0 |
-| Dijagram razreda | 1 | 0 | 0 | 0 | 0 | 0 |0 |
-| Dijagram stanja | 3 | 0 | 0 | 0 | 0 | 0 |0 |
-| Dijagram aktivnosti | 3 | 0 | 0 | 0 | 0 | 0 |0 |
+| Opis ostalih zahtjeva | 3 | 0 | 0 | 0 | 0 | 0 |0 |
+| Baza podataka | 3 | 0 | 0 | 10 | 20 | 7 |0 |
+| Dijagram razreda | 3 | 0 | 0 | 0 | 0 | 0 |0 |
+| Dijagram stanja | 4 | 0 | 0 | 0 | 0 | 0 |0 |
+| Dijagram aktivnosti | 4 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram komponenti | 3 | 0 | 0 | 0 | 0 | 0 |0 |
-| Korištene tehnologije i alati| 1 | 0 | 0 | 0 | 0 | 0 |0 |
-| Ispitivanje programskog rješenja - komponente | 1 | 0 | 10 | 2 | 0 | 0 |0 |
+| Korištene tehnologije i alati| 2 | 0 | 0 | 0 | 0 | 0 |0 |
+| Ispitivanje programskog rješenja - komponente | 2 | 0 | 10 | 2 | 0 | 0 |0 |
 | Ispitivanje programskog rješenja - sustav | 2 | 0 | 0 | 4 | 2 | 0 |0 |
-| Dijagram razmještaja | 2 | 0 | 0 | 0 | 0 | 0 |0 |
+| Dijagram razmještaja | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Upute za puštanje u pogon | 2 | 0 | 0 | 0 | 0 | 0 |0 |
-| Dnevnik sastajanja | 0.5 | 0 | 0 | 0 | 0 | 0 |0 |
-| Zaključak i budući rad | 1 | 0 | 0 | 0 | 0 | 0 |0 |
-| Popis literature | 0.5 | 0 | 0 | 0 | 0 | 0 |0 |
+| Dnevnik sastajanja | 1 | 0 | 0 | 0 | 0 | 0 |0 |
+| Zaključak i budući rad | 2 | 0 | 0 | 0 | 0 | 0 |0 |
+| Popis literature | 1 | 0 | 0 | 0 | 0 | 0 |0 |
 | Izrada prezentacije | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Autentikacija za backend | 0 | 0 | 10 | 40 | 0 | 0 |0 |
 | Prijava i registracija - frontend | 0 | 0 | 0 | 13 | 0 | 34 |23 |
