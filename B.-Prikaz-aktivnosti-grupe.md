@@ -140,42 +140,42 @@
 # Tablica aktivnosti
 | Aktivnost | Roko Vrdoljak | Nikola Colnar | Antonio Poleto | Tomislav Pap | Lovro Vuletić | Marko Grgurić | Karlo Matanić | 
 |-----------|---------------|---------------|----------------|--------------|---------------|---------------|---------------|
-| Upravljanje projektom | 0 | 0 | 0 | 0 | 0 | 0 |0 | 
+| Upravljanje projektom | 0 | 0 | 0 | 2 | 0 | 0 |0 | 
 | Opis projektnog zadatka | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Funkcionalni zahtjevi | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Opis pojedinih obrazaca | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram obrazaca | 4 | 0 | 0 | 0 | 0 | 0 |0 |
 | Sekvencijski dijagrami | 4 | 0 | 0 | 0 | 0 | 0 |0 |
 | Opis ostalih zahtjeva | 2 | 0 | 0 | 0 | 0 | 0 |0 |
-| Baza podataka | 2 | 0 | 0 | 0 | 15 | 0 |0 |
+| Baza podataka | 2 | 0 | 0 | 10 | 20 | 0 |0 |
 | Dijagram razreda | 1 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram stanja | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram aktivnosti | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram komponenti | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Korištene tehnologije i alati| 1 | 0 | 0 | 0 | 0 | 0 |0 |
-| Ispitivanje programskog rješenja - komponente | 1 | 0 | 0 | 0 | 0 | 0 |0 |
-| Ispitivanje programskog rješenja - sustav | 2 | 0 | 0 | 0 | 0 | 0 |0 |
+| Ispitivanje programskog rješenja - komponente | 1 | 0 | 0 | 2 | 0 | 0 |0 |
+| Ispitivanje programskog rješenja - sustav | 2 | 0 | 0 | 0 | 2 | 0 |0 |
 | Dijagram razmještaja | 2 | 0 | 0 | 0 | 0 | 0 |0 |
 | Upute za puštanje u pogon | 2 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dnevnik sastajanja | 0.5 | 0 | 0 | 0 | 0 | 0 |0 |
 | Zaključak i budući rad | 1 | 0 | 0 | 0 | 0 | 0 |0 |
 | Popis literature | 0.5 | 0 | 0 | 0 | 0 | 0 |0 |
 | Izrada prezentacije | 3 | 0 | 0 | 0 | 0 | 0 |0 |
-| Autentikacija za backend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Prijava i registracija - frontend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Prijava i registracija - backend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Autentikacija za backend | 0 | 0 | 0 | 40 | 0 | 0 |0 |
+| Prijava i registracija - frontend | 0 | 0 | 0 | 5 | 0 | 0 |0 |
+| Prijava i registracija - backend | 0 | 0 | 0 | 4 | 0 | 0 |0 |
 | Izrada kalendara | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dodavanje događaja - frontend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dodavanje događaja - backend | 0 | 0 | 0 | 0 | 5 | 0 |0 |
 | Likeovi i komentari | 0 | 0 | 0 | 0 | 5 | 0 |0 |
 | Uređivanje izgleda stranice | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Upravljanje granama na GitHubu | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Upravljanje granama na GitHubu | 0 | 0 | 0 | 5 | 0 | 0 |0 |
 | Implementacija Socket.io poslužitelja | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Autentifikacija Socket.io vezu | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Izrada React komponenti za chat | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Uključivanje AI agenta u chat | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Ostvarivanje funkcionalnosti - backend | 0 | 0 | 0 | 0 | 10 | 0 |0 |
-| Ostvarivanje funkcionalnosti - frontend| 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Ostvarivanje funkcionalnosti - backend | 0 | 0 | 0 | 170 | 50 | 0 |0 |
+| Ostvarivanje funkcionalnosti - frontend| 0 | 0 | 0 | 20 | 0 | 0 |0 |
 # Dijagram pregleda promjena
 
 # Ključni izazovi i rješenja
