@@ -99,6 +99,37 @@
 * Teme sastanka:
   * Predaja alfa verzije.
 
+17. sastanak
+* Datum: 16.1.2025
+* Prisustvovali: Nikola Colnar, Roko Vrdoljak, Marko Grgurić, Karlo Matanić, Tomislav Pap, Antonio Poleto, Lovro Vuletić.
+* Teme sastanka:
+  * Dogovor oko implementacije Socket.io servera
+  * Povezivanje servera sa ostatkom aplikacije i frontendom chata
+
+18. sastanak
+* Datum: 19.1.2025
+* Prisustvovali: Nikola Colnar, Roko Vrdoljak, Marko Grgurić, Karlo Matanić, Tomislav Pap, Antonio Poleto, Lovro Vuletić.
+* Teme sastanka:
+  * Rasprava o načinu implementacije AI-a
+
+19. sastanak
+* Datum: 22.1.2025
+* Prisustvovali: Nikola Colnar, Roko Vrdoljak, Marko Grgurić, Karlo Matanić, Tomislav Pap, Antonio Poleto, Lovro Vuletić.
+* Teme sastanka:
+  * Zajednička revizija dokumentacije
+  * Uklananjanje bugova
+
+20. sastanak
+* Datum: 23.1.2025
+* Prisustvovali: Nikola Colnar, Roko Vrdoljak, Marko Grgurić, Karlo Matanić, Tomislav Pap, Antonio Poleto, Lovro Vuletić.
+* Teme sastanka:
+  * Izrada prezentacije
+
+
+
+
+
+
 
   
 
