@@ -130,6 +130,11 @@
 
 | Datum | Aktivnost                                                                                     | Članovi tima |                                                                                       
 |-------------|-----------------------------------------------------------------------------------------------|-----------|
+| 8.10.2024-22.10.2024  | Napraviti GitHub repozitorij, napisati početke dokumentacije, podijeliti uloge, učenje tehnologija| Svi članovi tima|
+| 22.10.2024-12.11.2024  | Razrada potrebne dokumentacije za prvu predaju| Nikola Colnar i Roko Vrdoljak|
+| 22.10.2024-12.11.2024  | Organizacija baze podataka i izrada dijagrama baze podataka | Lovro Vuletić|
+| 22.10.2024-12.11.2024  | Razvoj frontenda za prijavu, registraciju i božićno odbrojavanje | Marko Grgurić i Karlo Matanić|
+                                        
 
 
 
