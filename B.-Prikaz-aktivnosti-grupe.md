@@ -153,7 +153,7 @@
 | Dijagram aktivnosti | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Dijagram komponenti | 3 | 0 | 0 | 0 | 0 | 0 |0 |
 | Korištene tehnologije i alati| 1 | 0 | 0 | 0 | 0 | 0 |0 |
-| Ispitivanje programskog rješenja - komponente | 1 | 0 | 7 | 2 | 0 | 0 |0 |
+| Ispitivanje programskog rješenja - komponente | 1 | 0 | 10 | 2 | 0 | 0 |0 |
 | Ispitivanje programskog rješenja - sustav | 2 | 0 | 0 | 4 | 2 | 0 |0 |
 | Dijagram razmještaja | 2 | 0 | 0 | 0 | 0 | 0 |0 |
 | Upute za puštanje u pogon | 2 | 0 | 0 | 0 | 0 | 0 |0 |
@@ -175,7 +175,7 @@
 | Izrada React komponenti za chat | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Uključivanje AI agenta u chat | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | Ostvarivanje funkcionalnosti - backend | 0 | 0 | 10 | 70 | 40 | 20 |0 |
-| Ostvarivanje funkcionalnosti - frontend| 0 | 0 | 0 | 20 | 0 | 90 |0 |
+| Ostvarivanje funkcionalnosti - frontend| 0 | 0 | 5 | 20 | 0 | 90 |0 |
 
 # Ključni izazovi i rješenja
 
