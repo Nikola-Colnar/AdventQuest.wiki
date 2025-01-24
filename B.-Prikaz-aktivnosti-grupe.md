@@ -141,26 +141,26 @@
 | Aktivnost | Roko Vrdoljak | Nikola Colnar | Antonio Poleto | Tomislav Pap | Lovro Vuletić | Marko Grgurić | Karlo Matanić | 
 |-----------|---------------|---------------|----------------|--------------|---------------|---------------|---------------|
 | Upravljanje projektom | 0 | 0 | 0 | 0 | 0 | 0 |0 | 
-| Opis projektnog zadatka | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Funkcionalni zahtjevi | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Opis pojedinih obrazaca | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Dijagram obrazaca | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Sekvencijski dijagrami | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Opis ostalih zahtjeva | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Baza podataka | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Dijagram razreda | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Dijagram stanja | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Dijagram aktivnosti | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Dijagram komponenti | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Korištene tehnologije i alati| 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Ispitivanje programskog rješenja - komponente | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Ispitivanje programskog rješenja - sustav | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Dijagram razmještaja | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Upute za puštanje u pogon | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Dnevnik sastajanja | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Zaključak i budući rad | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Popis literature | 0 | 0 | 0 | 0 | 0 | 0 |0 |
-| Izrada prezentacije | 0 | 0 | 0 | 0 | 0 | 0 |0 |
+| Opis projektnog zadatka | 3 | 0 | 0 | 0 | 0 | 0 |0 |
+| Funkcionalni zahtjevi | 3 | 0 | 0 | 0 | 0 | 0 |0 |
+| Opis pojedinih obrazaca | 3 | 0 | 0 | 0 | 0 | 0 |0 |
+| Dijagram obrazaca | 4 | 0 | 0 | 0 | 0 | 0 |0 |
+| Sekvencijski dijagrami | 3 | 0 | 0 | 0 | 0 | 0 |0 |
+| Opis ostalih zahtjeva | 2 | 0 | 0 | 0 | 0 | 0 |0 |
+| Baza podataka | 2 | 0 | 0 | 0 | 0 | 0 |0 |
+| Dijagram razreda | 1 | 0 | 0 | 0 | 0 | 0 |0 |
+| Dijagram stanja | 3 | 0 | 0 | 0 | 0 | 0 |0 |
+| Dijagram aktivnosti | 2 | 0 | 0 | 0 | 0 | 0 |0 |
+| Dijagram komponenti | 3 | 0 | 0 | 0 | 0 | 0 |0 |
+| Korištene tehnologije i alati| 1 | 0 | 0 | 0 | 0 | 0 |0 |
+| Ispitivanje programskog rješenja - komponente | 1 | 0 | 0 | 0 | 0 | 0 |0 |
+| Ispitivanje programskog rješenja - sustav | 0 | 2 | 0 | 0 | 0 | 0 |0 |
+| Dijagram razmještaja | 2 | 0 | 0 | 0 | 0 | 0 |0 |
+| Upute za puštanje u pogon | 2 | 0 | 0 | 0 | 0 | 0 |0 |
+| Dnevnik sastajanja | 0.5 | 0 | 0 | 0 | 0 | 0 |0 |
+| Zaključak i budući rad | 1 | 0 | 0 | 0 | 0 | 0 |0 |
+| Popis literature | 0.5 | 0 | 0 | 0 | 0 | 0 |0 |
+| Izrada prezentacije | 2 | 0 | 0 | 0 | 0 | 0 |0 |
 | Autentikacija za backend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | prijava i registracija - frontend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
 | prijava i registracija - backend | 0 | 0 | 0 | 0 | 0 | 0 |0 |
