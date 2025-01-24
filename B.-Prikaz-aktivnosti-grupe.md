@@ -135,7 +135,6 @@
 | 22.10.2024-12.11.2024  | Organizacija baze podataka i izrada dijagrama baze podataka | Lovro Vuletić|
 | 22.10.2024-12.11.2024  | Razvoj frontenda za prijavu, registraciju i božićno odbrojavanje | Marko Grgurić i Karlo Matanić|
 | 22.10.2024-12.11.2024  | Razvoj backenda za prijavu i registraciju| Tomislav Pap i Antonio Poleto|
-| 22.10.2024-12.11.2024  | Firebase i OAuth 2.0|Antonio Poleto|
 
 
 # Tablica aktivnosti
